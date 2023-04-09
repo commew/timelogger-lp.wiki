@@ -1,4 +1,4 @@
-# 時間管理アプリLP のWiki
+# timmew LP のWiki
 (追加修正予定)  
 Commew チーム開発体験企画 2023 のLPに関するWikiです  
 
