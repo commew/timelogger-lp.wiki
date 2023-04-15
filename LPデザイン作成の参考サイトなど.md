@@ -7,7 +7,8 @@
 | [Timelogger Plus](https://timeloggerapp.com/)  |
 | [Session](https://www.stayinsession.com/)  | timmew のイメージとは異なるけど、タイマー系アプリということで参考にできそう<br> 掲載項目などは研究の価値あり |
 | [Payme](https://payme.tokyo/) | イエロー系のサイトでシンプル、作りやすそう |
-| [Toggl - Time Tracker & Employee Timesheet Software](https://toggl.com/) | タイマー系アプリで参考に出来そう 
+| [Toggl - Time Tracker & Employee Timesheet Software](https://toggl.com/) | タイマー系アプリで参考に出来そう |
+| [Focus Keeper - Time Management App](https://focuskeeper.co/) | タイマー系アプリで参考に出来そう |
 
 # 参考テンプレート
 
